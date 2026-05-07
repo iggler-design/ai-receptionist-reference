@@ -1,0 +1,10 @@
+{
+  "call_id": "call_demo_123",
+  "caller_name": "Alex Caller",
+  "caller_phone": "+15551234567",
+  "caller_email": "alex@example.com",
+  "transcript": "Hi, I need a quote for installing a new system next week. Can someone call me back today?",
+  "metadata": {
+    "assistant_id": "demo_assistant"
+  }
+}
